@@ -1,0 +1,39 @@
+
+# Python virtual environments
+NeuroSentinel_env/
+venv/
+.venv/
+env/
+
+# Large trained models
+backend/saved_models/
+
+# Sensitive files
+backend/credentials.json
+backend/current_user.txt
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Authentication tokens and secrets
+backend/token.json
+backend/tokens/
+**/token.json
+**/tokens/
+*.json.key
