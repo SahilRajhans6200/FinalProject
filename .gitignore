@@ -1,39 +1,67 @@
-
-# Python virtual environments
-NeuroSentinel_env/
+# Python environment
 venv/
 .venv/
 env/
+__pycache__/
+*.pyc
 
-# Large trained models
-backend/saved_models/
-
-# Sensitive files
-backend/credentials.json
-backend/current_user.txt
+# Environment variables
 .env
 .env.*
+!.env.example
 
-# Python cache
-__pycache__/
-*.py[cod]
+# Google OAuth credentials
+credentials.json
+client_secret*.json
+token.json
+tokens/
 
-# Temporary files
+# Machine learning models
+saved_model/
+saved_models/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.pkl
+*.joblib
+*.onnx
+
+# Datasets
+datasets/
+*.parquet
+
+# Frontend dependencies
+node_modules/
+dist/
+.vite/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Logs and caches
 *.log
-*.tmp
+.cache/
 
 # IDE files
-.idea/
 .vscode/
+.idea/
 
-# OS files
+# Operating system files
 .DS_Store
 Thumbs.db
 
+# Project-specific virtual environment
+NeuroSentinel_env/
 
-# Authentication tokens and secrets
-backend/token.json
-backend/tokens/
-**/token.json
-**/tokens/
-*.json.key
+# Saved ML models
+backend/saved_models/
+
+# Sensitive user information
+backend/credentials.json
+backend/current_user.txt
+
+# Python compiled files
+*.py[cod]

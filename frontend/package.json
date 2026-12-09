@@ -1,0 +1,31 @@
+{
+  "name": "neurosentinel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "5",
+    "@reduxjs/toolkit": "2",
+    "@tailwindcss/vite": "4",
+    "lucide-react": "0.468",
+    "react": "19",
+    "react-dom": "19",
+    "react-hook-form": "^7.92.0",
+    "react-redux": "9",
+    "react-router-dom": "7",
+    "tailwindcss": "4"
+  },
+  "devDependencies": {
+    "@eslint/js": "9",
+    "@vitejs/plugin-react": "4",
+    "eslint": "9",
+    "eslint-plugin-react": "7",
+    "eslint-plugin-react-hooks": "5",
+    "globals": "16",
+    "vite": "6"
+  }
+}
